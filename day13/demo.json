@@ -1,0 +1,20 @@
+{
+  "books": [
+    {"code": "bk1", "title": "Мастер и Маргарита", "author": "Михаил Булгаков"},
+    {"code": "bk2", "title": "Ревизор", "author": "Николай Гоголь"},
+    {"code": "bk3", "title": "Капитанская дочка", "author": "Александр Пушкин"}
+  ],
+  "readers": [
+    {"card": "r1", "name": "Аня"},
+    {"card": "r2", "name": "Илья"}
+  ],
+  "loans": [
+    {
+      "book_code": "bk2",
+      "reader_card": "r2",
+      "issued_on": "2025-01-10",
+      "due_on": "2025-01-24",
+      "returned_on": null
+    }
+  ]
+}

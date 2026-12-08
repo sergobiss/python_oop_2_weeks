@@ -1,0 +1,44 @@
+{
+  "books": [
+    {
+      "code": "42",
+      "title": "сосание сани",
+      "author": "шанам"
+    },
+    {
+      "code": "67",
+      "title": "42 факта о газяве и кириках",
+      "author": "даун"
+    }
+  ],
+  "readers": [
+    {
+      "card": "0",
+      "name": "0"
+    },
+    {
+      "card": "h1",
+      "name": "ГАЗЯВА"
+    },
+    {
+      "card": "й42",
+      "name": "бугоил"
+    }
+  ],
+  "loans": [
+    {
+      "book_code": "42",
+      "reader_card": "h1",
+      "issued_on": "2026-12-01",
+      "due_on": "2026-12-15",
+      "returned_on": "2026-12-01"
+    },
+    {
+      "book_code": "67",
+      "reader_card": "й42",
+      "issued_on": "2026-12-01",
+      "due_on": "2026-12-15",
+      "returned_on": null
+    }
+  ]
+}
